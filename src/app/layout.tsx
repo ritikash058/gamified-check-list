@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Gamified CheckList",
-  description: "A gamified checklist application",
+  title: "Stash Away",
+  description: "Set a savings goal and move closer with every amount you save",
 };
 
 export default function RootLayout({

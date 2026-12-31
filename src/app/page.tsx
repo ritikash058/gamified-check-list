@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import Image from 'next/image';
 import { ArrowLeft, Check, Flag, History, Map as MapIcon, Pencil, PiggyBank, Trash2, Trophy } from 'lucide-react';
-import meadow from '../../public/reading-meadow.png';
+import meadow from '../assets/reading-meadow.webp';
 
 // All money is stored in cents so sums stay exact.
 type Goal = { name: string; target: number; currency: string };

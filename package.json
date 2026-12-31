@@ -6,7 +6,8 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "build:pages": "next build && node -e \"fs.rmSync('docs',{recursive:true,force:true});fs.cpSync('out','docs',{recursive:true})\""
   },
   "dependencies": {
     "lucide-react": "^1.98.0",

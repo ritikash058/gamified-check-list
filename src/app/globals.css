@@ -1,4 +1,6 @@
 @import "tailwindcss";
+/* The built site is not source code, so do not scan it for class names. */
+@source not "../../docs";
 
 @custom-variant dark (&:is(.dark *));
 
